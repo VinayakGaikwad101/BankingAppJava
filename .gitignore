@@ -1,0 +1,11 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore bank audit logs (personal data)
+*.log
+
+# Ignore IDE specific folders 
+.classpath
+.settings/
+.vscode/
+.idea/
